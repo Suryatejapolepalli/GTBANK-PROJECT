@@ -1,0 +1,101 @@
+customer_id,customer_name,city,state,segment,kyc_status
+C0001,Jennifer Contreras,Charlesbury,NH,Retail,Pending
+C0002,Alexis Smith,New Keithchester,KS,Premium,Approved
+C0003,Valerie Wood,Port Robert,ME,Premium,Approved
+C0004,Cathy Taylor,Port Stephenborough,NH,Corporate,Approved
+C0005,Michael Santos,East Seanmouth,WY,Premium,Approved
+C0006,Shelby Hernandez,New Timothy,ME,Premium,Approved
+C0007,Becky Johnston,Lake Courtney,MS,Retail,Pending
+C0008,Melissa Vega,Lake Mark,DE,Premium,Approved
+C0009,John Romero,Benderport,TX,Premium,Pending
+C0010,Rebecca Phillips,New Robert,MT,Retail,Approved
+C0011,Steven Jordan,Brianshire,ID,Corporate,Approved
+C0012,Mark Moran,South Sherriborough,AS,Corporate,Approved
+C0013,Terry Williams,Sharpside,WA,Retail,Pending
+C0014,John Wells,Lake Lisafort,TX,Corporate,Approved
+C0015,James Johnson,North Nicholasside,AL,Premium,Approved
+C0016,John Morton,South Savannah,NH,Retail,Pending
+C0017,Michael Hernandez,Oliverstad,NY,Premium,Pending
+C0018,David Hoffman,New Sandrabury,MO,Retail,Pending
+C0019,Brianna Patel,Lake Cynthia,IL,Retail,Approved
+C0020,Dustin Bowman,West Lynn,UT,Retail,Pending
+C0021,Katrina Hanson,Port Kimberly,KY,Premium,Pending
+C0022,Victoria Rice,South Amberburgh,CO,Retail,Approved
+C0023,Jennifer Alvarez,Andrewtown,WI,Premium,Approved
+C0024,Sarah Parker,West Lynn,MS,Retail,Approved
+C0025,Jacob Hays,Nicholastown,KY,Premium,Approved
+C0026,Mary Reed,Smithberg,NC,Premium,Approved
+C0027,Jason Arellano,Vickietown,DE,Premium,Approved
+C0028,David Williamson,South Taylor,IA,Corporate,Pending
+C0029,Jennifer Floyd,Michaelfurt,CA,Retail,Pending
+C0030,Holly Ross,East Amychester,IN,Retail,Pending
+C0031,Stacie Nash,Marystad,DC,Corporate,Pending
+C0032,Zachary Smith,Port Mary,MS,Premium,Approved
+C0033,William Morrison,Myersstad,SD,Premium,Pending
+C0034,Mrs. Kimberly Thompson,Lake Christopher,ID,Retail,Approved
+C0035,Timothy Tate,Lisaborough,MN,Retail,Pending
+C0036,Nicholas Perkins,Jasonfurt,NY,Retail,Pending
+C0037,Harold Walker,New Jill,WV,Retail,Approved
+C0038,Donna Knox,Hollyton,MS,Corporate,Approved
+C0039,Meagan Bowers,Lake Deborah,WY,Corporate,Approved
+C0040,Henry Leach,Lake Michelleton,VI,Corporate,Approved
+C0041,Rachel Stephens,Klineview,WI,Corporate,Pending
+C0042,Darrell Rivera,West Annaville,PR,Premium,Pending
+C0043,Julia Smith,Millermouth,ID,Retail,Approved
+C0044,Teresa Mclaughlin,Lake Stephanieshire,MN,Premium,Approved
+C0045,Casey Campbell,Johnville,AR,Corporate,Pending
+C0046,Dennis Hurst,Port Heatherside,KS,Premium,Pending
+C0047,Alexandria Edwards,Sharonmouth,ME,Premium,Pending
+C0048,Jamie Davis,Dominguezside,PW,Premium,Approved
+C0049,Nancy Martinez,Port Mary,MO,Retail,Approved
+C0050,Rebecca White,Lake Codyside,WV,Retail,Approved
+C0051,Pamela Chaney,South Kimberlytown,MT,Corporate,Approved
+C0052,Lawrence Elliott,Port Cliffordshire,MD,Premium,Approved
+C0053,Belinda Webster,Jordanview,DE,Corporate,Approved
+C0054,Kelly Jimenez,East Samantha,AZ,Retail,Approved
+C0055,Jennifer Johnson,West Douglas,TN,Corporate,Approved
+C0056,Catherine Johnson,New Felicia,FL,Corporate,Pending
+C0057,David Schmidt,Martinhaven,SC,Retail,Pending
+C0058,Lindsay Anderson,Lake Nichole,NM,Retail,Pending
+C0059,Jennifer Spence,Michelletown,GA,Premium,Pending
+C0060,Matthew Baker,North Allison,AS,Corporate,Pending
+C0061,Shawn Cohen,South Michaelside,MS,Corporate,Pending
+C0062,Jennifer Dyer,Danielshire,TX,Retail,Pending
+C0063,Teresa Wise,Port Dakotaville,VA,Premium,Approved
+C0064,Beth Watson,Whiteburgh,MS,Corporate,Pending
+C0065,Travis Clark,Wattstown,AK,Premium,Pending
+C0066,Matthew Jackson,Hicksborough,FL,Corporate,Pending
+C0067,Margaret Johnson,South Danielfurt,VI,Corporate,Approved
+C0068,Richard Stark,South Jillianstad,NM,Corporate,Approved
+C0069,Susan Mcpherson,Lake Bonnie,AS,Retail,Pending
+C0070,Caitlin Sellers,South Katherine,VA,Premium,Pending
+C0071,Kyle Lewis,Perryland,NM,Corporate,Approved
+C0072,John Hansen,Jenniferberg,RI,Retail,Approved
+C0073,Lisa Bender,Jessicaberg,PW,Premium,Pending
+C0074,Kimberly Rodriguez,Waltersberg,VA,Corporate,Pending
+C0075,Jose Johnson,Rogersmouth,ID,Retail,Pending
+C0076,Kristopher Garza,Brittanyborough,AL,Retail,Approved
+C0077,Stephen Lewis,Jamesberg,HI,Premium,Pending
+C0078,Christopher Martinez,Gloriaville,HI,Retail,Approved
+C0079,Tony Fisher,East Corey,AR,Premium,Pending
+C0080,Timothy Roberson,South Ginafort,OR,Retail,Pending
+C0081,Gregory Ritter,North Thomasville,IA,Retail,Pending
+C0082,Ethan Brock,Fordhaven,CT,Retail,Pending
+C0083,Troy Johnson,New Lindaville,FL,Retail,Pending
+C0084,Jamie Tate,Lake Justinborough,WV,Corporate,Approved
+C0085,Jessica Nielsen,North Carlos,IA,Retail,Approved
+C0086,Christina Diaz,Lake Cynthia,WV,Corporate,Approved
+C0087,Rebecca Edwards,East Sarahhaven,OR,Retail,Approved
+C0088,Eric Young,Lake Colleenmouth,CO,Premium,Approved
+C0089,Paul Orozco,Alexanderton,HI,Retail,Approved
+C0090,Carolyn Cox,Lake Michelleton,GU,Corporate,Pending
+C0091,Robert Christensen,West Cynthia,ID,Corporate,Pending
+C0092,Jamie Sanders,Nguyenview,SC,Retail,Approved
+C0093,Stuart Knight,Lake Davidmouth,NY,Corporate,Approved
+C0094,Samantha Russo,Lake Taraton,KS,Corporate,Approved
+C0095,Ashley Moore,Georgeland,MH,Premium,Pending
+C0096,Robert Hodge,Gomezshire,NH,Corporate,Approved
+C0097,Melissa Roberts,Gregoryfurt,AL,Retail,Approved
+C0098,William Perez,Lake Brandy,PW,Retail,Approved
+C0099,Douglas Phillips,Stephaniehaven,DC,Retail,Pending
+C0100,Nicholas Taylor,Port Jerryton,NV,Retail,Approved
