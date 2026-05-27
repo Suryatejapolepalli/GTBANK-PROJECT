@@ -40,7 +40,10 @@ The challenge is to:
 
 ---
 
-# Solution Architecture
+## Architecture Diagram
+
+![GCP Banking Architecture](architecture/gcp_architecture.png)
+
 
 ## Batch Pipeline
 
